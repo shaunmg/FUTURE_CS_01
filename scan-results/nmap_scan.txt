@@ -1,0 +1,69 @@
+nmap -sV --top-ports 100 juice-shop.herokuapp.com
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-15 17:55 +0300
+Warning: Hostname juice-shop.herokuapp.com resolves to 4 IPs. Using 75.2.17.243.
+Nmap scan report for juice-shop.herokuapp.com (75.2.17.243)
+Host is up (0.20s latency).
+Other addresses for juice-shop.herokuapp.com (not scanned): 166.117.220.134 166.117.223.131 166.117.24.213
+rDNS record for 75.2.17.243: ac6596540076cca96.awsglobalaccelerator.com
+Not shown: 98 filtered tcp ports (no-response)
+PORT    STATE SERVICE  VERSION
+80/tcp  open  http     heroku-router
+443/tcp open  ssl/http Golang net/http server
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.993%I=7%D=12/15%Time=6B21550A%P=i686-pc-windows-windows%
+SF:r(GetRequest,C0,"HTTP/1\.0\x20400\x20Bad\x20Request\r\nCache-Control:\x
+SF:20no-cache,\x20no-store\r\nContent-Type:\x20text/html;\x20charset=utf-8
+SF:\r\nDate:\x202026-12-15\x2014:56:05\.276843381\x20\+0000\x20UTC\r\nServ
+SF:er:\x20heroku-router\r\nContent-Length:\x200\r\n\r\n")%r(HTTPOptions,C0
+SF:,"HTTP/1\.0\x20400\x20Bad\x20Request\r\nCache-Control:\x20no-cache,\x20
+SF:no-store\r\nContent-Type:\x20text/html;\x20charset=utf-8\r\nDate:\x2020
+SF:26-12-15\x2014:56:06\.080369786\x20\+0000\x20UTC\r\nServer:\x20heroku-r
+SF:outer\r\nContent-Length:\x200\r\n\r\n")%r(FourOhFourRequest,C0,"HTTP/1\
+SF:.0\x20400\x20Bad\x20Request\r\nCache-Control:\x20no-cache,\x20no-store\
+SF:r\nContent-Type:\x20text/html;\x20charset=utf-8\r\nDate:\x202026-12-15\
+SF:x2014:56:17\.196902182\x20\+0000\x20UTC\r\nServer:\x20heroku-router\r\n
+SF:Content-Length:\x200\r\n\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.993%T=SSL%I=7%D=12/15%Time=6B215511%P=i686-pc-windows-w
+SF:indows%r(GetRequest,2F2,"HTTP/1\.0\x20404\x20Not\x20Found\r\nCache-Cont
+SF:rol:\x20no-cache,\x20no-store\r\nContent-Type:\x20text/html;\x20charset
+SF:=utf-8\r\nServer:\x20Heroku\r\nVia:\x201\.0\x20heroku-router\r\nDate:\x
+SF:20Tue,\x2015\x20Dec\x202026\x2014:56:12\x20GMT\r\nContent-Length:\x2055
+SF:5\r\n\r\n<!DOCTYPE\x20html>\n<html>\n\x20\x20<head>\n\x20\x20\x20\x20<m
+SF:eta\x20name=\"viewport\"\x20content=\"width=device-width,\x20initial-sc
+SF:ale=1\">\n\x20\x20\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20
+SF:<title>No\x20such\x20app</title>\n\x20\x20\x20\x20<style\x20media=\"scr
+SF:een\">\n\x20\x20\x20\x20\x20\x20html,body,iframe\x20{\n\x20\x20\x20\x20
+SF:\x20\x20\x20\x20margin:\x200;\n\x20\x20\x20\x20\x20\x20\x20\x20padding:
+SF:\x200;\n\x20\x20\x20\x20\x20\x20}\n\n\x20\x20\x20\x20\x20\x20html,body\
+SF:x20{\n\x20\x20\x20\x20\x20\x20\x20\x20height:\x20100%;\n\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20overflow:\x20hidden;\n\x20\x20\x20\x20\x20\x20}\n\n\x2
+SF:0\x20\x20\x20\x20\x20iframe\x20{\n\x20\x20\x20\x20\x20\x20\x20\x20width
+SF::\x20100%;\n\x20\x20\x20\x20\x20\x20\x20\x20height:\x20100%;\n\x20\x20\
+SF:x20\x20\x20\x20\x20\x20border:\x200;\n\x20\x20\x20\x20\x20\x20}\n\x20\x
+SF:20\x20\x20</style>\n\x20\x20</head>\n\x20\x20<body>\n\x20\x20\x20\x20<i
+SF:frame\x20src=\"https://www\.herokucdn\.com/error-pages/no-such-app\.htm
+SF:l\"></iframe>\n\x20\x20</body>\n</html>")%r(HTTPOptions,2F2,"HTTP/1\.0\
+SF:x20404\x20Not\x20Found\r\nCache-Control:\x20no-cache,\x20no-store\r\nCo
+SF:ntent-Type:\x20text/html;\x20charset=utf-8\r\nServer:\x20Heroku\r\nVia:
+SF:\x201\.0\x20heroku-router\r\nDate:\x20Tue,\x2015\x20Dec\x202026\x2014:5
+SF:6:13\x20GMT\r\nContent-Length:\x20555\r\n\r\n<!DOCTYPE\x20html>\n<html>
+SF:\n\x20\x20<head>\n\x20\x20\x20\x20<meta\x20name=\"viewport\"\x20content
+SF:=\"width=device-width,\x20initial-scale=1\">\n\x20\x20\x20\x20<meta\x20
+SF:charset=\"utf-8\">\n\x20\x20\x20\x20<title>No\x20such\x20app</title>\n\
+SF:x20\x20\x20\x20<style\x20media=\"screen\">\n\x20\x20\x20\x20\x20\x20htm
+SF:l,body,iframe\x20{\n\x20\x20\x20\x20\x20\x20\x20\x20margin:\x200;\n\x20
+SF:\x20\x20\x20\x20\x20\x20\x20padding:\x200;\n\x20\x20\x20\x20\x20\x20}\n
+SF:\n\x20\x20\x20\x20\x20\x20html,body\x20{\n\x20\x20\x20\x20\x20\x20\x20\
+SF:x20height:\x20100%;\n\x20\x20\x20\x20\x20\x20\x20\x20overflow:\x20hidde
+SF:n;\n\x20\x20\x20\x20\x20\x20}\n\n\x20\x20\x20\x20\x20\x20iframe\x20{\n\
+SF:x20\x20\x20\x20\x20\x20\x20\x20width:\x20100%;\n\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20height:\x20100%;\n\x20\x20\x20\x20\x20\x20\x20\x20border:\x200
+SF:;\n\x20\x20\x20\x20\x20\x20}\n\x20\x20\x20\x20</style>\n\x20\x20</head>
+SF:\n\x20\x20<body>\n\x20\x20\x20\x20<iframe\x20src=\"https://www\.herokuc
+SF:dn\.com/error-pages/no-such-app\.html\"></iframe>\n\x20\x20</body>\n</h
+SF:tml>");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 179.38 seconds
